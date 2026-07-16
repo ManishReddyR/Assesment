@@ -1,0 +1,25 @@
+<main class="page-container">
+  <header class="dashboard-header">
+    <div>
+      @if (currentUser(); as user) {
+        <p class="welcome-text">Welcome, {{ user.email }}</p>
+      }
+    </div>
+
+    <button type="button" (click)="logout()">Logout</button>
+  </header>
+
+  <div class="content-grid">
+    <app-contact-form (contactCreated)="handleContactCreated($event)" />
+
+    <div>
+      @if (loadError()) {
+        <p class="load-error">
+          {{ loadError() }}
+        </p>
+      }
+
+      <app-contact-list [contacts]="contacts()" [isLoading]="isLoading()" />
+    </div>
+  </div>
+</main>

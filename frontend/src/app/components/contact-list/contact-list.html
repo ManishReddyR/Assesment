@@ -1,0 +1,31 @@
+<section class="list-card">
+  <h2>Contacts</h2>
+
+  @if (isLoading()) {
+    <p>Loading contacts...</p>
+  } @else if (contacts().length === 0) {
+    <p>No contacts have been added yet.</p>
+  } @else {
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Phone Number</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          @for (contact of contacts(); track contact.id) {
+            <tr>
+              <td>{{ contact.name }}</td>
+              <td>{{ contact.address }}</td>
+              <td>{{ contact.phone }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</section>
