@@ -1,5 +1,5 @@
 import { HttpClient } from '@angular/common/http';
-import { computed, inject, Injectable, signal } from '@angular/core';
+import { inject, Injectable, signal } from '@angular/core';
 import { Router } from '@angular/router';
 import { Observable, tap } from 'rxjs';
 
@@ -21,7 +21,9 @@ export class AuthService {
 
   readonly currentUser = this.currentUserSignal.asReadonly();
 
-  readonly isAuthenticated = computed(() => Boolean(this.getToken()));
+  isAuthenticated(): boolean {
+    return Boolean(this.getToken());
+  }
 
   login(credentials: LoginRequest): Observable<LoginResponse> {
     return this.http.post<LoginResponse>(`${this.apiUrl}/login`, credentials).pipe(

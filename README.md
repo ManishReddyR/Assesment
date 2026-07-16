@@ -114,10 +114,6 @@ spring.datasource.password=<your_postgres_password>
 
 The database schema is created automatically when the application starts.
 
-```
-spring.jpa.hibernate.ddl-auto=update
-```
-
 ---
 
 ## 3. Run the Backend
