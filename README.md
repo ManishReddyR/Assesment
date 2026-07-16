@@ -98,12 +98,6 @@ cd Assessment
 
 ## 2. Configure PostgreSQL
 
-Create the database:
-
-```bash
-createdb assesment
-```
-
 If your PostgreSQL username or password differs from the defaults, update the database configuration in:
 
 ```
