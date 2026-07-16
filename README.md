@@ -1,4 +1,4 @@
-# Contact Management Assessment
+# Assessment
 
 A full-stack contact management application built using **Angular 21** and **Spring Boot 4.1 (Java 17)**. The application allows authenticated users to manage contact records stored in a **PostgreSQL** database. It implements all the requirements for both **Level 1** and **Level 2** of the assessment.
 
