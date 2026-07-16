@@ -89,9 +89,9 @@ Before running the project, ensure the following software is installed:
 ## 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ManishReddyR/Assesment.git
 
-cd contact-management-assessment
+cd Assessment
 ```
 
 ---
